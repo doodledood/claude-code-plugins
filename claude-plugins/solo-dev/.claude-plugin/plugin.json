@@ -1,10 +1,10 @@
 {
   "name": "solo-dev",
   "description": "Toolkit for solo developers to build, manage, and grow their business - customer profiling, brand guidelines, design system, SEO strategy, X/Twitter growth strategy, and more",
-  "version": "1.21.0",
+  "version": "1.21.1",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",

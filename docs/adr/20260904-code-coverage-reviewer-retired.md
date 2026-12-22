@@ -14,7 +14,7 @@ Plugin structure
 
 The evidence that was missing then is that the capability is not lost by deleting it — it is duplicated, and the duplicate is the maintained copy. `review-code` ships a `test-quality` dimension whose stated job is the same one: *"reporting scenarios with no test (coverage gaps) and tests that exist but don't actually validate behavior"* (`references/test-quality.md:3`). That dimension is better bounded than the standalone specialist. It draws an explicit line against `code-testability`, which owns the design that makes testing hard, and every other dimension in the set routes coverage findings to it by name. `review-code` is in the tracked set that `.claude/.manifest-dev-sync.json` records, so it is maintained upstream in `manifest-dev` and arrives here by sync. `code-coverage-reviewer` is in no tracked set, so nothing has maintained it since the day it was copied in.
 
-Aviram ruled it retired.
+The owner ruled it retired.
 
 ## Decision
 
@@ -42,5 +42,5 @@ This closes the decision [20260904-repository-local-specialists-are-skills-not-a
 - `doodledood/second-brain` retired its own hand-copied instance separately in PR #404. Neither deletion propagates to the other; no sync connects the copies.
 
 ## Source
-- Session: Aviram's ruling, given after the no-caller finding was reported to him twice and left unacted
+- Session: the owner's ruling, given after the no-caller finding was reported to them twice and left unacted
 - Related: closes the open decision in [20260904-repository-local-specialists-are-skills-not-agents](20260904-repository-local-specialists-are-skills-not-agents.md); follows the retirement precedent in [20260817-prompt-engineering-plugin-retired](20260817-prompt-engineering-plugin-retired.md); landed alongside [20260904-define-session-learning-skills-retired](20260904-define-session-learning-skills-retired.md)

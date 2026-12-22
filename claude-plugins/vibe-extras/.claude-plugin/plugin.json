@@ -1,10 +1,10 @@
 {
   "name": "vibe-extras",
   "description": "Standalone utilities for codebase exploration, web research, git operations, and code maintenance",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",

@@ -30,7 +30,7 @@ This extends [20260723](20260723-agents-and-hooks-consolidated-into-skills.md) f
 
 ## Alternatives Considered
 
-- **Retire `code-coverage-reviewer` instead of converting it.** It has no caller, and [20260817-prompt-engineering-plugin-retired](20260817-prompt-engineering-plugin-retired.md) establishes that this repository will delete unused capability outright. Not chosen here: that record was Aviram's explicit ruling on a named plugin, and it does not reach these two files. Converting keeps the retirement decision open; retiring now would foreclose it on nobody's authority.
+- **Retire `code-coverage-reviewer` instead of converting it.** It has no caller, and [20260817-prompt-engineering-plugin-retired](20260817-prompt-engineering-plugin-retired.md) establishes that this repository will delete unused capability outright. Not chosen here: that record was the owner's explicit ruling on a named plugin, and it does not reach these two files. Converting keeps the retirement decision open; retiring now would foreclose it on nobody's authority.
 - **Fold it into `review-code`'s `references/` directory, the way upstream folded the other nine reviewers.** Rejected: `review-code` is in the tracked set, so a repository-local reference file added under it would be deleted by the next sync that rewrites that skill.
 - **Leave both as agents and only rewrite the caller's wording.** Rejected: it fixes the sentence and not the thing the sentence points at. The reader would follow harness-agnostic prose to a file whose frontmatter only one harness can read.
 
@@ -46,5 +46,5 @@ This extends [20260723](20260723-agents-and-hooks-consolidated-into-skills.md) f
 - Anything outside this repository that dispatched either specialist by its agent name is broken, and there is no shim.
 
 ## Source
-- Session: converted at Aviram's instruction, with the no-caller finding for `code-coverage-reviewer` reported rather than acted on
+- Session: converted at the owner's instruction, with the no-caller finding for `code-coverage-reviewer` reported rather than acted on
 - Related: extends [20260723-agents-and-hooks-consolidated-into-skills](20260723-agents-and-hooks-consolidated-into-skills.md) from the synced payload to repository-local components; the layout it follows is the one [20260807-layout-verdict-is-per-repo-not-per-skill](20260807-layout-verdict-is-per-repo-not-per-skill.md) settled; mirrors `doodledood/second-brain#403`

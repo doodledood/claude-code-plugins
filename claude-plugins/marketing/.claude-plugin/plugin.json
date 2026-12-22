@@ -1,10 +1,10 @@
 {
   "name": "marketing",
   "description": "Value-first marketing workflows for promoting products on social platforms using browser automation and human-quality prose",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",

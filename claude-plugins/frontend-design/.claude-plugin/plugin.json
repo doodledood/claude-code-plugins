@@ -1,10 +1,10 @@
 {
   "name": "frontend-design",
   "description": "Frontend design patterns and implementation skills for distinctive, non-generic UI experiences",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",
