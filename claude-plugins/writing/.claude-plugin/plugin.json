@@ -1,10 +1,10 @@
 {
   "name": "writing",
   "description": "Research-backed writing toolkit: anti-AI prose principles, iterative review loop, author voice capture, and voice-matched content generation",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",

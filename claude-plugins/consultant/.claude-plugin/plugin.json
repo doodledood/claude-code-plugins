@@ -1,10 +1,10 @@
 {
   "name": "consultant",
   "description": "Flexible multi-provider LLM consultations using Python/LiteLLM - includes consultant agent, review/bug-investigation commands, and consultant skill for deep AI-powered code analysis across 100+ models",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "author": {
     "name": "doodledood",
-    "email": "aviram.kofman@gmail.com"
+    "email": "doodledood@users.noreply.github.com"
   },
   "homepage": "https://github.com/doodledood/claude-code-plugins",
   "license": "MIT",

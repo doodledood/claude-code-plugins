@@ -6,6 +6,12 @@ Format: `[plugin-name] vX.Y.Z` - Brief description
 
 ## [Unreleased]
 
+- [consultant] v1.9.4 - Use a GitHub no-reply address as the author contact
+- [frontend-design] v1.1.1 - Use a GitHub no-reply address as the author contact
+- [marketing] v0.4.1 - Use a GitHub no-reply address as the author contact
+- [solo-dev] v1.21.1 - Use a GitHub no-reply address as the author contact
+- [vibe-extras] v2.6.1 - Use a GitHub no-reply address as the author contact
+- [writing] v1.3.1 - Use a GitHub no-reply address as the author contact
 - [consultant] v1.9.3 - Reformat `consultant_cli.py` to the repository's formatter. Two f-strings divided without spaces around the operator, which the formatter this repository configures has always wanted spaced; nothing ran it until `scripts/check.sh` existed, so the drift sat in the file. No behaviour change.
 - **BREAKING**: [prompt-engineering] Plugin retired and removed from the marketplace. Prompt authoring and review already came from [manifest-dev](https://github.com/doodledood/manifest-dev) (v3.0.0, v4.0.0), leaving a plugin named for a capability it no longer provided. Gone with it: the `auto-optimize-prompt`, `compress-prompt` and `optimize-prompt-token-efficiency` skills and the `prompt-reviewer`, `prompt-compression-verifier` and `prompt-token-efficiency-verifier` agents. These have no upstream replacement — recovering one means reading it out of git history.
 - **BREAKING**: [prompt-engineering] v4.0.0 - Removed the review-prompt skill; it now comes from [manifest-dev](https://github.com/doodledood/manifest-dev), which grew its own and maintains it. Same rule as v3.0.0 applied to the one skill that had since gained an upstream equivalent: where a capability exists upstream in a better-maintained form, this repository consumes it. The plugin keeps auto-optimize-prompt, compress-prompt, and optimize-prompt-token-efficiency, which have no upstream twin, plus its three agents — manifest-dev ships none. Also refreshes the plugin README and the two repository READMEs, which still advertised the prompt-engineering skill this plugin stopped shipping in v3.0.0.
